@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Racnex — Minecraft Creator World | Resource Packs, Skins &amp; Atherix UI</title>
+  <meta name="description" content="Explore Racnex's interactive 3D Minecraft-style creator world featuring custom resource packs, skins, utility &amp; UI mods, devlog blogs, and Atherix UI.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231e2329'/%3E%3Crect x='2' y='2' width='12' height='5' fill='%2368ab48'/%3E%3Crect x='2' y='7' width='12' height='7' fill='%23865b3c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/minecraft.css">
+</head>
+<body>
+  <canvas id="world-canvas" aria-label="Interactive 3D Overworld Spawn Hub"></canvas>
+
+  <!-- Floating Minecraft Title Screen Overlay -->
+  <section class="home-hero">
+    <div class="home-logo-wrap">
+      <h1 class="home-title">RACNEX</h1>
+      <span class="home-splash" id="home-splash">7 UIs, 1 Mod!</span>
+    </div>
+    <p class="home-tagline">Resource Packs &bull; Custom Skins &bull; Utility &amp; UI Mods</p>
+    <div class="home-actions">
+      <a href="atherix.html" data-world-nav="Atherix UI" class="mc-btn mc-btn-accent">Explore Atherix UI</a>
+      <a href="mods.html" data-world-nav="Mods &amp; Packs" class="mc-btn mc-btn-primary">Mods &amp; Packs</a>
+      <a href="blogs.html" data-world-nav="Devlogs &amp; Blog" class="mc-btn mc-btn-gold">Devlogs</a>
+      <a href="about.html" data-world-nav="About Racnex" class="mc-btn mc-btn-ghost">About Me</a>
+    </div>
+  </section>
+
+  <!-- Subtle Interactive World Hint -->
+  <aside class="home-world-tip mc-panel">
+    <strong>EXPLORE THE WORLD</strong>
+    Drag to orbit, scroll to zoom, or click the glowing portals, anvil shrine, lectern, and Racnex avatar right in 3D!
+  </aside>
+
+  <!-- Featured Flagship Project Callout -->
+  <aside class="home-featured mc-panel">
+    <div class="mc-panel-header">
+      <h2 class="mc-panel-title">★ Current Project</h2>
+      <span class="mc-badge mc-badge-accent">In Progress</span>
+    </div>
+    <div class="mc-panel-body">
+      <div class="home-featured-banner">
+        <img src="assets/images/resource_pack_thumb.jpg" alt="Atherix UI showcase">
+        <div>
+          <div style="font-family:var(--font-pixel);font-size:14px;color:var(--mc-text)">Atherix UI</div>
+          <div style="font-size:12px;color:var(--mc-text-muted)">7 Main Menu UI varieties &amp; feature additions</div>
+        </div>
+      </div>
+      <a href="atherix.html" data-world-nav="Atherix UI" class="mc-btn mc-btn-accent mc-btn-sm" style="width:100%">Preview All 7 Layouts →</a>
+    </div>
+  </aside>
+
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/textures.js"></script>
+  <script src="js/world-core.js"></script>
+  <script src="js/ui-shell.js"></script>
+  <script src="js/worlds/home.js"></script>
+</body>
+</html>
